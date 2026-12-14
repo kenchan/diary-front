@@ -25,12 +25,12 @@ npm run astro -- [command]  # Run Astro CLI commands
 
 ### Content Collection
 - **Location**: `src/content/article/` (500+ markdown files)
-- **Schema**: Defined in `src/content/article/config.ts` using Zod
+- **Schema**: Defined in `src/content.config.ts` (glob loader over `src/content/article/`) using Zod
   - `title`: string (article title)
   - `slug`: string (URL slug, usually same as filename)
   - `publishedOn`: date (display date for sorting)
-  - `createdAt`: date (original creation timestamp)
-  - `updatedAt`: date (last modification timestamp)
+  - `createdAt`: string (original creation timestamp, displayed as-is)
+  - `updatedAt`: string (last modification timestamp, displayed as-is)
 - **Sorting**: Articles sorted by `publishedOn` descending throughout site
 
 ### Page Structure
