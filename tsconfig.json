@@ -1,11 +1,5 @@
 {
   "extends": "astro/tsconfigs/base",
-  "compilerOptions": {
-    "types": [
-      "marked",
-      "dompurify"
-    ]
-  },
   "include": [
     "./src/**/*.ts"
   , "src/pages/rss.xml.ts"  ]

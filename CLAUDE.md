@@ -62,7 +62,7 @@ npm run astro -- [command]  # Run Astro CLI commands
 
 ### Markdown Processing
 - **Syntax highlighting**: Shiki with `github-light` theme (astro.config.mjs)
-- **Dependencies**: `marked`, `highlight.js`, `isomorphic-dompurify` for additional processing if needed
+- **Dependencies**: `marked` converts article bodies to HTML for the RSS feed (`src/pages/rss.xml.ts`)
 - Content rendered via Astro's built-in markdown engine
 
 ## Deployment
